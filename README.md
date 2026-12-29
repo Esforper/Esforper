@@ -47,20 +47,20 @@ Worked on Airflow and dbt pipelines and built machine learning models to predict
 <tr>
 <td width="50%" valign="top">
 
-#### [Offline Agentic RAG Assistant](https://github.com/Esforper/foundry-local-agentic-rag)
+#### [Offline RAG Assistant](https://github.com/Esforper/foundry-local-agentic-rag)
 
-Answers questions about university regulations in Turkish, with cited sources, fully offline. A LangGraph agent picks its own tool, retrieval combines dense search with BM25, and a grounding check flags answers the sources do not support. Runs small models on CPU through Microsoft Foundry Local.
+Answers questions about university regulations in Turkish, with cited sources, fully offline. Small local models kept getting stuck in loops, so I kept the flow short: hybrid search (dense + BM25), a hard limit on tool calls, a check for repeated output with one retry, and a grounding check on the answer.
 
-`LangGraph` `RAG` `Foundry Local` `Streamlit` · <sub>Python</sub>
+`RAG` `LangGraph` `Foundry Local` `Streamlit` · <sub>Python</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### Multi-Agent Decision Support System
+#### Department Head's Assistant
 
-Graduation project. Specialised LLM agents help a university department run internships, Erasmus, transfer and accreditation processes, with RAG over official documents and RAGAS evaluation.
+Graduation project. A multi-agent system that takes routine work off a university department head, from internships and Erasmus to accreditation. A planner splits each question, a router sends the parts to module agents that work in parallel, and a critic checks the evidence before an answer is written. Includes RAG over official documents, LLM-as-a-judge checks and RAGAS evaluation.
 
-`multi-agent` `FastAPI` `ChromaDB` `MongoDB` · <sub>Python, TypeScript · private repo</sub>
+`multi-agent` `RAG` `FastAPI` `ChromaDB` `Docker` · <sub>Python, TypeScript · private repo</sub>
 
 </td>
 </tr>
@@ -69,7 +69,7 @@ Graduation project. Specialised LLM agents help a university department run inte
 
 #### RITSUM
 
-My personal assistant on Telegram. A manager agent calls calendar and project specialists as tools, with hybrid RAG memory, loop guards, tool budgets and dialogue evaluation tests.
+My personal assistant on Telegram. A manager agent calls calendar and project specialists as tools to plan my day, keep notes and lists, and set reminders. Memory lives in Markdown files with hybrid search on top, and loop guards and tool budgets keep long runs under control.
 
 `agents` `MCP` `LanceDB` `Google Calendar API` · <sub>Python · private repo</sub>
 
@@ -78,7 +78,7 @@ My personal assistant on Telegram. A manager agent calls calendar and project sp
 
 #### [AA Next](https://github.com/Esforper/AA-Next)
 
-Gamified news app that turns Anadolu Agency stories into short, narrated reels with a personalised feed. Hackathon finalist; I led the team and built the backend.
+Gamified news app that turns Anadolu Agency stories into short reels read aloud with text-to-speech. The feed learns from what each reader watches, and two players can compete in a live news quiz. Hackathon finalist; I led the team and built the backend.
 
 `Flutter` `FastAPI` `React` `OpenAI TTS` · <sub>Dart, Python, TypeScript</sub>
 
@@ -89,7 +89,7 @@ Gamified news app that turns Anadolu Agency stories into short, narrated reels w
 
 #### [Turkish NER Text Anonymizer](https://github.com/Esforper/Turkish-NER-Text-Anonymizer)
 
-Course project, built as a team of three. Fine-tunes Turkish BERT on WikiNER plus synthetic data to recognise nine entity types, and compares six transformer models on the same data.
+Course project, built as a team of three. A fine-tuned Turkish BERT finds nine entity types in text and swaps them for fake values, so messages can go to an AI model without the real data. Trained on WikiNER plus synthetic data, with six transformer models compared.
 
 `BERT` `NER` `Hugging Face` · <sub>Jupyter Notebook</sub>
 
