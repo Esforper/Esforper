@@ -37,14 +37,14 @@ export const slug = (heading) =>
  * what the headings use -- the decoration lives in the agent cards and the
  * summary line, where it cannot break a link. `assertLinkable` enforces it.
  */
-const heading = (agent) => `agent ${agent.label}`;
+const heading = (agent) => agent.heading ?? `agent ${agent.label}`;
 
 function assertLinkable(text) {
   const anchor = slug(text);
   if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(anchor)) {
     throw new Error(
       `Heading "${text}" slugs to "${anchor}", which depends on how GitHub strips punctuation. ` +
-      `Use lowercase words separated by single spaces so the anchor is unambiguous.`,
+      `Use plain words separated by single spaces so the anchor is unambiguous.`,
     );
   }
   return anchor;
@@ -94,11 +94,11 @@ function projectGrid(profile) {
       const tags = p.tags.map((t) => `\`${t}\``).join(' ');
       return `<td width="50%" valign="top">
 
-#### [${p.title}](${url})
+#### ${p.private ? p.title : `[${p.title}](${url})`}
 
 ${p.blurb}
 
-${tags} · <sub>${esc(p.lang)}</sub>
+${tags} · <sub>${esc(p.lang)}${p.private ? ' · private repo' : ''}</sub>
 
 </td>`;
     });
@@ -122,7 +122,7 @@ async function archive(profile) {
     return '<!-- data/repos.json missing: run `node scripts/fetch-repos.mjs` -->';
   }
 
-  const featured = new Set(profile.projects.map((p) => p.repo));
+  const featured = new Set([...profile.projects.map((p) => p.repo), ...(profile.archiveHidden ?? [])]);
   const rest = repos.filter((r) => !featured.has(r.name));
 
   const rows = rest.map((r) => {

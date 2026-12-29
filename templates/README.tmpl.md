@@ -24,9 +24,11 @@
 
 {{HEADER}}
 
-{{NAV}}
-
 {{TAGLINE}}
+
+{{LINKS}}
+
+{{NAV}}
 
 ---
 
@@ -55,7 +57,5 @@
 {{ARCHIVE}}
 
 ---
-
-{{LINKS}}
 
 {{UPDATED}}

@@ -8,98 +8,105 @@
   </picture>
 </p>
 
+<p align="center"><em>AI Engineer in Istanbul. I build LLM workflows, agents and RAG systems, mostly in Python.</em></p>
+
 <p align="center">
-  <a href="#agent-orchestrator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-orchestrator-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-orchestrator-light.svg"><img alt="orchestrator — who is behind this runtime" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-orchestrator-light.svg" width="156"></picture></a>
-  <a href="#agent-researcher"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-researcher-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-researcher-light.svg"><img alt="researcher — the layer underneath the agents" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-researcher-light.svg" width="156"></picture></a>
-  <a href="#agent-builder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-builder-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-builder-light.svg"><img alt="builder — the things that actually run" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-builder-light.svg" width="156"></picture></a>
-  <a href="#agent-analyst"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-analyst-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-analyst-light.svg"><img alt="analyst — commit workload and stack" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-analyst-light.svg" width="156"></picture></a>
-  <a href="#agent-archivist"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-archivist-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-archivist-light.svg"><img alt="archivist — everything else" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-archivist-light.svg" width="156"></picture></a>
+  <a href="https://www.linkedin.com/in/omer-faruk-dolanbay/">LinkedIn</a>&nbsp; · &nbsp;<a href="mailto:dolanbayomerfaruk@gmail.com">Email</a>
 </p>
 
-<p align="center"><em>I build the coordination layer — the part that decides which agent speaks next, and why.</em></p>
+<p align="center">
+  <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-orchestrator-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-orchestrator-light.svg"><img alt="orchestrator — about me" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-orchestrator-light.svg" width="156"></picture></a>
+  <a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-researcher-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-researcher-light.svg"><img alt="researcher — where I have worked" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-researcher-light.svg" width="156"></picture></a>
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-builder-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-builder-light.svg"><img alt="builder — things I have built" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-builder-light.svg" width="156"></picture></a>
+  <a href="#activity-and-stack"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-analyst-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-analyst-light.svg"><img alt="analyst — commit activity and stack" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-analyst-light.svg" width="156"></picture></a>
+  <a href="#other-repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-archivist-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-archivist-light.svg"><img alt="archivist — other repositories" src="https://raw.githubusercontent.com/Esforper/Esforper/runtime/agent-archivist-light.svg" width="156"></picture></a>
+</p>
 
 ---
 
-## agent orchestrator
+## About
 
-I build **multi-agent systems** — specifically the coordination layer: routing, handoff, and the rules that decide which agent runs next and when the whole thing should stop.
+I'm an AI Engineer and a 2026 Computer Engineering graduate of Istanbul Health and Technology University, where I ranked first in my faculty and department (GPA 3.88/4.00).
 
-The interesting failures are almost never in the model. They are in the seams. An agent answers confidently from context it should have rejected. A planner hands off work it already finished. A loop runs because nobody defined a termination condition. Swapping in a stronger model hides those for a while; it does not fix any of them.
+I care less about getting a model to run once than about making it reliable inside a real product: clear steps, fixed output formats, checks on what the model says, and a cost that makes sense.
 
-So most of what I build runs on **small models, locally** — Foundry Local, no API key, nothing leaving the machine. The constraint is deliberate. When you cannot escalate your way out of a bad handoff, the orchestration has to actually be correct.
+## Experience
 
-## agent researcher
+**AI Engineer, [Assistemia](https://www.assistemia.com)** (London-based startup, remote, part-time) · Jul 2025 – Nov 2026  
+Owned planning and development of 2 of 13 product modules: a Reference Converter and a Hallucination Checker for academic papers. Built their multi-step LLM workflows with input routing, iterative loops and LLM-as-a-judge checks, and cut the Reference Converter's LLM cost per document by about 40%.
 
-A confident agent on top of bad context is worse than no agent — it produces a wrong answer with a reasoning trace attached. So a large share of my work sits *below* the agent layer, where the context is decided.
+**Data Engineer Intern, Digiturk** · Jun – Jul 2025  
+Worked on Airflow and dbt pipelines and built machine learning models to predict customer churn.
 
-Chunking that survives Turkish morphology. NER-based anonymisation, so personal data is removed before a model ever sees it. And evaluation harnesses, because without one you cannot tell whether a change helped or simply relocated the error.
+**Competitions**  
+4th in Türkiye, TEKNOFEST 2026 Quantum Technologies (Hardware) · 1st place, Save the Future 2026 Ideathon · Finalist, Anadolu Agency Media Technologies Hackathon · Semi-finalist in three TEKNOFEST 2026 AI contests
 
-## agent builder
+## Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### [Foundry Local Agentic RAG](https://github.com/Esforper/foundry-local-agentic-rag)
+#### [Offline Agentic RAG Assistant](https://github.com/Esforper/foundry-local-agentic-rag)
 
-A Turkish assistant that escalates through three coordination strategies — plain RAG, then agentic RAG, then multi-agent — so the cost of coordination is only paid when the question needs it. Runs entirely offline on small models via Microsoft Foundry Local.
+Answers questions about university regulations in Turkish, with cited sources, fully offline. A LangGraph agent picks its own tool, retrieval combines dense search with BM25, and a grounding check flags answers the sources do not support. Runs small models on CPU through Microsoft Foundry Local.
 
-`multi-agent` `RAG` `SLM` `offline` `Turkish` · <sub>Python</sub>
+`LangGraph` `RAG` `Foundry Local` `Streamlit` · <sub>Python</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### [Multi-Agent Decision Support System](https://github.com/Esforper/multi-agent-llm-based-intelligent-decision-support-system-for-university-administrative-processes)
+#### Multi-Agent Decision Support System
 
-University administrative processes handled as an agent pipeline — intake, routing, drafting, review — rather than one prompt attempting all four and doing none of them well.
+Graduation project. Specialised LLM agents help a university department run internships, Erasmus, transfer and accreditation processes, with RAG over official documents and RAGAS evaluation.
 
-`multi-agent` `LLM` `decision support` · <sub>Python</sub>
+`multi-agent` `FastAPI` `ChromaDB` `MongoDB` · <sub>Python, TypeScript · private repo</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### [Claude Usage Bar](https://github.com/Esforper/claude-usage-bar)
+#### RITSUM
 
-Live Claude usage quota pinned to the Windows 11 taskbar. Small, but I look at it more often than anything else I have written.
+My personal assistant on Telegram. A manager agent calls calendar and project specialists as tools, with hybrid RAG memory, loop guards, tool budgets and dialogue evaluation tests.
 
-`Windows` `tooling` `desktop` · <sub>Python</sub>
+`agents` `MCP` `LanceDB` `Google Calendar API` · <sub>Python · private repo</sub>
 
 </td>
+<td width="50%" valign="top">
+
+#### [AA Next](https://github.com/Esforper/AA-Next)
+
+Gamified news app that turns Anadolu Agency stories into short, narrated reels with a personalised feed. Hackathon finalist; I led the team and built the backend.
+
+`Flutter` `FastAPI` `React` `OpenAI TTS` · <sub>Dart, Python, TypeScript</sub>
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### [Turkish NER Text Anonymizer](https://github.com/Esforper/Turkish-NER-Text-Anonymizer)
 
-Named-entity recognition tuned for Turkish, used as a scrubbing stage so personal data is stripped before it reaches a model at all.
+Course project, built as a team of three. Fine-tunes Turkish BERT on WikiNER plus synthetic data to recognise nine entity types, and compares six transformer models on the same data.
 
-`NLP` `NER` `privacy` `Turkish` · <sub>Jupyter Notebook</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### [Rating-Based DAG System](https://github.com/Esforper/Rating-Based-DAG-System-Airflow-PostgreSQL-)
-
-Airflow DAGs over PostgreSQL where scheduling priority follows a rating signal instead of a fixed cron — the scheduler decides what matters next.
-
-`Airflow` `PostgreSQL` `data` · <sub>Python</sub>
+`BERT` `NER` `Hugging Face` · <sub>Jupyter Notebook</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### [AA-Next](https://github.com/Esforper/AA-Next)
+#### [Claude Usage Bar](https://github.com/Esforper/claude-usage-bar)
 
-Flutter client. TODO: one sentence on what this is — it is the only featured repo with no description on GitHub.
+Windows 11 tray app that shows live Claude usage inside the taskbar and switches between accounts. Released with CI builds and checksums.
 
-`Flutter` `mobile` · <sub>Dart</sub>
+`PySide6` `Windows` `GitHub Actions` · <sub>Python</sub>
 
 </td>
 </tr>
 </table>
 
-## agent analyst
+## Activity and stack
 
 <p align="center">
   <picture>
@@ -117,40 +124,35 @@ Flutter client. TODO: one sentence on what this is — it is the only featured r
   </picture>
 </p>
 
-**orchestration** &nbsp; `Python` `multi-agent pipelines` `Foundry Local` `Ollama` `OpenAI / Anthropic APIs`  
-**retrieval** &nbsp; `vector stores` `NER preprocessing` `chunking strategies` `eval harnesses`  
-**data** &nbsp; `PostgreSQL` `Airflow` `pandas`  
-**platform** &nbsp; `C# / .NET` `Java` `FastAPI` `Docker`  
-**client** &nbsp; `Flutter / Dart` `JavaScript`
+**LLM & agents** &nbsp; `LangGraph` `LangChain` `RAG` `MCP` `OpenAI API` `Gemini API` `Ollama` `Foundry Local`  
+**ML & NLP** &nbsp; `PyTorch` `Hugging Face Transformers` `BERT fine-tuning` `NER` `scikit-learn` `RAGAS`  
+**backend** &nbsp; `Python` `FastAPI` `C# / ASP.NET Core` `Docker` `GitHub Actions` `Pytest`  
+**data** &nbsp; `SQL` `PostgreSQL / pgvector` `MongoDB` `ChromaDB` `Airflow` `dbt`  
+**client** &nbsp; `React` `Flutter`
 
-## agent archivist
+## Other repositories
 
 <details>
-<summary><code>▸ 21 more repositories</code></summary>
+<summary><code>▸ 16 more repositories</code></summary>
 
 <br>
 
 | repository | language | description | last push |
 | --- | --- | --- | --- |
-| [ScheduleProject_Python](https://github.com/Esforper/ScheduleProject_Python) <sub>fork</sub> | — | — | 2025-09 |
 | [ScheduleProjectAlgorithmTest-Python-](https://github.com/Esforper/ScheduleProjectAlgorithmTest-Python-) | `HTML` | Pythonda, uygulamada kullanılacak algoritmalar ve yapılar için temel bir yapı oluşturulması ve test ortamı olması amaçlanmıştır. | 2025-09 |
+| [Rating-Based-DAG-System-Airflow-PostgreSQL-](https://github.com/Esforper/Rating-Based-DAG-System-Airflow-PostgreSQL-) | `Python` | — | 2025-07 |
 | [Yetenek-Pusulas-Platform](https://github.com/Esforper/Yetenek-Pusulas-Platform) | `C#` | — | 2025-06 |
-| [Yetenek_Pusulasi_Web_Platform](https://github.com/Esforper/Yetenek_Pusulasi_Web_Platform) | `C#` | — | 2025-06 |
 | [GOODFLUENCE-](https://github.com/Esforper/GOODFLUENCE-) | `HTML` | — | 2025-05 |
 | [Verilog-IAS-Architecture](https://github.com/Esforper/Verilog-IAS-Architecture) | `Verilog` | — | 2025-01 |
 | [Spotify-DB-project](https://github.com/Esforper/Spotify-DB-project) | `HTML` | — | 2025-01 |
-| [TestRepo](https://github.com/Esforper/TestRepo) | — | — | 2024-12 |
 | [Auto-Article-Summarizer](https://github.com/Esforper/Auto-Article-Summarizer) | `Python` | — | 2024-09 |
 | [WordGuessingGame](https://github.com/Esforper/WordGuessingGame) | `Python` | — | 2024-09 |
-| [AcademicianPlatform](https://github.com/Esforper/AcademicianPlatform) <sub>fork</sub> | `C#` | A web platform that connects academicians with each other. | 2024-09 |
 | [WordPredictorChat](https://github.com/Esforper/WordPredictorChat) | `Python` | — | 2024-09 |
 | [SchedularApp](https://github.com/Esforper/SchedularApp) | `C#` | — | 2024-05 |
-| [MyHealthAssistantProject](https://github.com/Esforper/MyHealthAssistantProject) <sub>fork</sub> | — | Bu proje, yapay zeka entegrasyonu ve proje mentörlüğümle geliştirilmiş bir sağlıkla ilgili mobil uygulamadır. Sağlık sorularınıza yanıt bulabileceğiniz, spor takibi yapabileceğiniz ve beslenmeyle ilgili öneriler alabileceğiniz bir platform sunar. | 2024-05 |
 | [long-way-for-hello-world](https://github.com/Esforper/long-way-for-hello-world) | `C` | — | 2024-02 |
 | [AcademicStaff-information-web-scraping-selenium](https://github.com/Esforper/AcademicStaff-information-web-scraping-selenium) | `Python` | — | 2024-02 |
 | [AdamAsmaca](https://github.com/Esforper/AdamAsmaca) | `Java` | — | 2024-02 |
 | [OpenAI-API-Example](https://github.com/Esforper/OpenAI-API-Example) | `Jupyter Notebook` | — | 2024-02 |
-| [LibraryManagmentSystem](https://github.com/Esforper/LibraryManagmentSystem) <sub>fork</sub> | — | — | 2023-12 |
 | [Project-TaskPulse](https://github.com/Esforper/Project-TaskPulse) | `C#` | — | 2023-12 |
 | [SosyalGelisimKulubu-web-design](https://github.com/Esforper/SosyalGelisimKulubu-web-design) | `HTML` | — | 2023-06 |
 
@@ -158,8 +160,4 @@ Flutter client. TODO: one sentence on what this is — it is the only featured r
 
 ---
 
-<p align="center">
-  <a href="https://github.com/Esforper">GitHub</a>&nbsp; · &nbsp;<a href="mailto:dolanbayomerfaruk@gmail.com">Email</a>
-</p>
-
-<p align="center"><sub>runtime rebuilt 2026-08-22 · generated by <code>scripts/render-readme.mjs</code></sub></p>
+<p align="center"><sub>runtime rebuilt 2026-12-29 · generated by <code>scripts/render-readme.mjs</code></sub></p>

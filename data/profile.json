@@ -1,149 +1,239 @@
 {
-  "_editing": "This file is the content source for the whole profile. Edit it, run `npm run build`, and every SVG + README section updates. Fields marked TODO are the only ones I could not derive from your public repos -- fill them in.",
-
+  "_editing": "This file is the content source for the whole profile. Edit it, run `npm run build`, and every SVG + README section updates.",
   "runtime": {
     "_note": "Where generated SVGs are published. Assets live on assetBranch so main never takes a bot commit.",
     "owner": "Esforper",
     "repo": "Esforper",
     "assetBranch": "runtime"
   },
-
   "identity": {
     "handle": "Esforper",
     "name": "Ömer Faruk Dolanbay",
-    "tagline": "I build the coordination layer — the part that decides which agent speaks next, and why.",
-    "location": "TODO: city, country",
+    "tagline": "AI Engineer in Istanbul. I build LLM workflows, agents and RAG systems, mostly in Python.",
+    "location": "Istanbul, Türkiye",
     "rotatingRoles": [
-      "agent orchestration",
-      "routing & handoff design",
-      "retrieval agents can trust",
-      "evaluation harnesses"
+      "LLM workflows & agents",
+      "retrieval-augmented generation",
+      "Turkish NLP",
+      "evaluation & cost control"
     ]
   },
-
   "agents": [
     {
       "id": "orchestrator",
       "label": "orchestrator",
-      "role": "identity · routing",
+      "role": "about me",
       "accent": "cyan",
       "metric": "start here",
-      "summary": "who is behind this runtime",
+      "summary": "about me",
       "body": [
-        "I build **multi-agent systems** — specifically the coordination layer: routing, handoff, and the rules that decide which agent runs next and when the whole thing should stop.",
-        "The interesting failures are almost never in the model. They are in the seams. An agent answers confidently from context it should have rejected. A planner hands off work it already finished. A loop runs because nobody defined a termination condition. Swapping in a stronger model hides those for a while; it does not fix any of them.",
-        "So most of what I build runs on **small models, locally** — Foundry Local, no API key, nothing leaving the machine. The constraint is deliberate. When you cannot escalate your way out of a bad handoff, the orchestration has to actually be correct."
-      ]
+        "I'm an AI Engineer and a 2026 Computer Engineering graduate of Istanbul Health and Technology University, where I ranked first in my faculty and department (GPA 3.88/4.00).",
+        "I care less about getting a model to run once than about making it reliable inside a real product: clear steps, fixed output formats, checks on what the model says, and a cost that makes sense."
+      ],
+      "heading": "About"
     },
     {
       "id": "researcher",
       "label": "researcher",
-      "role": "retrieval · NLP",
+      "role": "experience",
       "accent": "magenta",
-      "metric": "3 pipelines",
-      "summary": "the layer underneath the agents",
+      "metric": "2025-26",
+      "summary": "where I have worked",
       "body": [
-        "A confident agent on top of bad context is worse than no agent — it produces a wrong answer with a reasoning trace attached. So a large share of my work sits *below* the agent layer, where the context is decided.",
-        "Chunking that survives Turkish morphology. NER-based anonymisation, so personal data is removed before a model ever sees it. And evaluation harnesses, because without one you cannot tell whether a change helped or simply relocated the error."
-      ]
+        "**AI Engineer, [Assistemia](https://www.assistemia.com)** (London-based startup, remote, part-time) · Jul 2025 – Nov 2026  \nOwned planning and development of 2 of 13 product modules: a Reference Converter and a Hallucination Checker for academic papers. Built their multi-step LLM workflows with input routing, iterative loops and LLM-as-a-judge checks, and cut the Reference Converter's LLM cost per document by about 40%.",
+        "**Data Engineer Intern, Digiturk** · Jun – Jul 2025  \nWorked on Airflow and dbt pipelines and built machine learning models to predict customer churn.",
+        "**Competitions**  \n4th in Türkiye, TEKNOFEST 2026 Quantum Technologies (Hardware) · 1st place, Save the Future 2026 Ideathon · Finalist, Anadolu Agency Media Technologies Hackathon · Semi-finalist in three TEKNOFEST 2026 AI contests"
+      ],
+      "heading": "Experience"
     },
     {
       "id": "builder",
       "label": "builder",
-      "role": "shipping",
+      "role": "projects",
       "accent": "green",
       "metric": "6 projects",
-      "summary": "the things that actually run",
+      "summary": "things I have built",
       "body": [
         "Python for the agent work, C# and Java for platform work, Dart when it has to be on a phone, and once — memorably — Verilog."
-      ]
+      ],
+      "heading": "Projects"
     },
     {
       "id": "analyst",
       "label": "analyst",
-      "role": "telemetry",
+      "role": "activity · stack",
       "accent": "amber",
       "metric": "live",
-      "summary": "commit workload and stack",
+      "summary": "commit activity and stack",
       "body": [
         "The monitor below is generated daily from the GitHub contributions API by a workflow in this repository. It is not a widget served from someone else's host — the SVG is built here, from my own data, and published to a branch that never touches this one."
-      ]
+      ],
+      "heading": "Activity and stack"
     },
     {
       "id": "archivist",
       "label": "archivist",
-      "role": "index",
+      "role": "other repos",
       "accent": "dim",
-      "metric": "21 repos",
-      "summary": "everything else",
+      "metric": "16 repos",
+      "summary": "other repositories",
       "body": [
         "The long tail: coursework, experiments, and things that were load-bearing for exactly one week."
-      ]
+      ],
+      "heading": "Other repositories"
     }
   ],
-
   "projects": [
     {
       "repo": "foundry-local-agentic-rag",
-      "title": "Foundry Local Agentic RAG",
+      "title": "Offline Agentic RAG Assistant",
       "lang": "Python",
       "featured": true,
-      "blurb": "A Turkish assistant that escalates through three coordination strategies — plain RAG, then agentic RAG, then multi-agent — so the cost of coordination is only paid when the question needs it. Runs entirely offline on small models via Microsoft Foundry Local.",
-      "tags": ["multi-agent", "RAG", "SLM", "offline", "Turkish"]
+      "blurb": "Answers questions about university regulations in Turkish, with cited sources, fully offline. A LangGraph agent picks its own tool, retrieval combines dense search with BM25, and a grounding check flags answers the sources do not support. Runs small models on CPU through Microsoft Foundry Local.",
+      "tags": [
+        "LangGraph",
+        "RAG",
+        "Foundry Local",
+        "Streamlit"
+      ]
     },
     {
       "repo": "multi-agent-llm-based-intelligent-decision-support-system-for-university-administrative-processes",
       "title": "Multi-Agent Decision Support System",
-      "lang": "Python",
+      "lang": "Python, TypeScript",
       "featured": true,
-      "blurb": "University administrative processes handled as an agent pipeline — intake, routing, drafting, review — rather than one prompt attempting all four and doing none of them well.",
-      "tags": ["multi-agent", "LLM", "decision support"]
+      "private": true,
+      "blurb": "Graduation project. Specialised LLM agents help a university department run internships, Erasmus, transfer and accreditation processes, with RAG over official documents and RAGAS evaluation.",
+      "tags": [
+        "multi-agent",
+        "FastAPI",
+        "ChromaDB",
+        "MongoDB"
+      ]
     },
     {
-      "repo": "claude-usage-bar",
-      "title": "Claude Usage Bar",
+      "repo": "RITSUM",
+      "title": "RITSUM",
       "lang": "Python",
       "featured": true,
-      "blurb": "Live Claude usage quota pinned to the Windows 11 taskbar. Small, but I look at it more often than anything else I have written.",
-      "tags": ["Windows", "tooling", "desktop"]
+      "private": true,
+      "blurb": "My personal assistant on Telegram. A manager agent calls calendar and project specialists as tools, with hybrid RAG memory, loop guards, tool budgets and dialogue evaluation tests.",
+      "tags": [
+        "agents",
+        "MCP",
+        "LanceDB",
+        "Google Calendar API"
+      ]
+    },
+    {
+      "repo": "AA-Next",
+      "title": "AA Next",
+      "lang": "Dart, Python, TypeScript",
+      "featured": true,
+      "blurb": "Gamified news app that turns Anadolu Agency stories into short, narrated reels with a personalised feed. Hackathon finalist; I led the team and built the backend.",
+      "tags": [
+        "Flutter",
+        "FastAPI",
+        "React",
+        "OpenAI TTS"
+      ]
     },
     {
       "repo": "Turkish-NER-Text-Anonymizer",
       "title": "Turkish NER Text Anonymizer",
       "lang": "Jupyter Notebook",
       "featured": true,
-      "blurb": "Named-entity recognition tuned for Turkish, used as a scrubbing stage so personal data is stripped before it reaches a model at all.",
-      "tags": ["NLP", "NER", "privacy", "Turkish"]
+      "blurb": "Course project, built as a team of three. Fine-tunes Turkish BERT on WikiNER plus synthetic data to recognise nine entity types, and compares six transformer models on the same data.",
+      "tags": [
+        "BERT",
+        "NER",
+        "Hugging Face"
+      ]
     },
     {
-      "repo": "Rating-Based-DAG-System-Airflow-PostgreSQL-",
-      "title": "Rating-Based DAG System",
+      "repo": "claude-usage-bar",
+      "title": "Claude Usage Bar",
       "lang": "Python",
       "featured": true,
-      "blurb": "Airflow DAGs over PostgreSQL where scheduling priority follows a rating signal instead of a fixed cron — the scheduler decides what matters next.",
-      "tags": ["Airflow", "PostgreSQL", "data"]
-    },
-    {
-      "repo": "AA-Next",
-      "title": "AA-Next",
-      "lang": "Dart",
-      "featured": true,
-      "blurb": "Flutter client. TODO: one sentence on what this is — it is the only featured repo with no description on GitHub.",
-      "tags": ["Flutter", "mobile"]
+      "blurb": "Windows 11 tray app that shows live Claude usage inside the taskbar and switches between accounts. Released with CI builds and checksums.",
+      "tags": [
+        "PySide6",
+        "Windows",
+        "GitHub Actions"
+      ]
     }
   ],
-
   "stack": [
-    { "group": "orchestration", "items": ["Python", "multi-agent pipelines", "Foundry Local", "Ollama", "OpenAI / Anthropic APIs"] },
-    { "group": "retrieval", "items": ["vector stores", "NER preprocessing", "chunking strategies", "eval harnesses"] },
-    { "group": "data", "items": ["PostgreSQL", "Airflow", "pandas"] },
-    { "group": "platform", "items": ["C# / .NET", "Java", "FastAPI", "Docker"] },
-    { "group": "client", "items": ["Flutter / Dart", "JavaScript"] }
+    {
+      "group": "LLM & agents",
+      "items": [
+        "LangGraph",
+        "LangChain",
+        "RAG",
+        "MCP",
+        "OpenAI API",
+        "Gemini API",
+        "Ollama",
+        "Foundry Local"
+      ]
+    },
+    {
+      "group": "ML & NLP",
+      "items": [
+        "PyTorch",
+        "Hugging Face Transformers",
+        "BERT fine-tuning",
+        "NER",
+        "scikit-learn",
+        "RAGAS"
+      ]
+    },
+    {
+      "group": "backend",
+      "items": [
+        "Python",
+        "FastAPI",
+        "C# / ASP.NET Core",
+        "Docker",
+        "GitHub Actions",
+        "Pytest"
+      ]
+    },
+    {
+      "group": "data",
+      "items": [
+        "SQL",
+        "PostgreSQL / pgvector",
+        "MongoDB",
+        "ChromaDB",
+        "Airflow",
+        "dbt"
+      ]
+    },
+    {
+      "group": "client",
+      "items": [
+        "React",
+        "Flutter"
+      ]
+    }
   ],
-
   "links": [
-    { "label": "GitHub", "url": "https://github.com/Esforper" },
-    { "label": "LinkedIn", "url": "TODO: https://linkedin.com/in/..." },
-    { "label": "Email", "url": "mailto:dolanbayomerfaruk@gmail.com" }
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/omer-faruk-dolanbay/"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:dolanbayomerfaruk@gmail.com"
+    }
+  ],
+  "archiveHidden": [
+    "TestRepo",
+    "ScheduleProject_Python",
+    "Yetenek_Pusulasi_Web_Platform",
+    "MyHealthAssistantProject",
+    "AcademicianPlatform",
+    "LibraryManagmentSystem"
   ]
 }
